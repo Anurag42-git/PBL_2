@@ -1,0 +1,16 @@
+{
+  "name": "electronic-gadgets-rental-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern single-page website for renting electronic gadgets (college project demo).",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "gadgets",
+    "rental",
+    "college-project",
+    "frontend"
+  ]
+}
+
